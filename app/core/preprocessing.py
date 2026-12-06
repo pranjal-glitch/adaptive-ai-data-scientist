@@ -200,7 +200,12 @@ def validate_and_detect_target(
             remaining_rows = len(non_null) - rare_rows_total
             remaining_classes = n_classes - len(rare)
 
-            if len(rare) >= 5 or singleton_ratio > 0.30:
+            if remaining_classes < 2:
+                blocking_errors.append(
+                    f"After accounting for {len(rare)} singleton class(es), fewer than 2 classes "
+                    "with >=2 samples remain for classification."
+                )
+            elif len(rare) >= 5 or (len(rare) >= 2 and singleton_ratio > 0.30):
                 warnings.append(
                     f"{len(rare)} of {n_classes} classes have fewer than 2 samples "
                     f"({singleton_ratio:.0%} singleton classes)."
