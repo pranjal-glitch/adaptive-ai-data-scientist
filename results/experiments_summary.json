@@ -1,0 +1,685 @@
+[
+  {
+    "case_id": "01_binary_breast_cancer",
+    "dataset": "sklearn_breast_cancer",
+    "target": "target",
+    "task_type": "Classification",
+    "rows_raw": 569,
+    "cols_raw": 31,
+    "rows_used": 569,
+    "n_train": 455,
+    "n_test": 114,
+    "duplicate_rows": 0,
+    "missing_before": 0,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "LogisticRegression",
+    "best_metrics": {
+      "accuracy": 0.9824561403508771,
+      "precision_weighted": 0.9824561403508771,
+      "recall_weighted": 0.9824561403508771,
+      "f1_weighted": 0.9824561403508771,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "worst texture",
+        "importance": 0.072758,
+        "raw_importance": 1.255088,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "radius error",
+        "importance": 0.06278,
+        "raw_importance": 1.082965,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "worst concave points",
+        "importance": 0.055286,
+        "raw_importance": 0.953686,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "worst area",
+        "importance": 0.054942,
+        "raw_importance": 0.947756,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "worst radius",
+        "importance": 0.054934,
+        "raw_importance": 0.947616,
+        "method": "linear_coefficients"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "02_multiclass_wine",
+    "dataset": "sklearn_wine",
+    "target": "target",
+    "task_type": "Classification",
+    "rows_raw": 178,
+    "cols_raw": 14,
+    "rows_used": 178,
+    "n_train": 142,
+    "n_test": 36,
+    "duplicate_rows": 0,
+    "missing_before": 0,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "RandomForestClassifier",
+    "best_metrics": {
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0,
+      "n_classes": 3
+    },
+    "top_features": [
+      {
+        "feature": "color_intensity",
+        "importance": 0.18758,
+        "raw_importance": 0.18758,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "flavanoids",
+        "importance": 0.159561,
+        "raw_importance": 0.159561,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "proline",
+        "importance": 0.146799,
+        "raw_importance": 0.146799,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "alcohol",
+        "importance": 0.117913,
+        "raw_importance": 0.117913,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "hue",
+        "importance": 0.101538,
+        "raw_importance": 0.101538,
+        "method": "tree_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "03a_regression_diabetes",
+    "dataset": "sklearn_diabetes",
+    "target": "target",
+    "task_type": "Regression",
+    "rows_raw": 442,
+    "cols_raw": 11,
+    "rows_used": 442,
+    "n_train": 353,
+    "n_test": 89,
+    "duplicate_rows": 0,
+    "missing_before": 0,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "GradientBoostingRegressor",
+    "best_metrics": {
+      "mae": 44.60329704365656,
+      "mse": 2898.4366729135227,
+      "rmse": 53.837130987019755,
+      "r2": 0.4529343796683364
+    },
+    "top_features": [
+      {
+        "feature": "bmi",
+        "importance": 0.393101,
+        "raw_importance": 0.393101,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "s5",
+        "importance": 0.249583,
+        "raw_importance": 0.249583,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "bp",
+        "importance": 0.082979,
+        "raw_importance": 0.082979,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "s2",
+        "importance": 0.06149,
+        "raw_importance": 0.06149,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "age",
+        "importance": 0.049612,
+        "raw_importance": 0.049612,
+        "method": "tree_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "03b_regression_house_prices",
+    "dataset": "datasets/house-prices.csv",
+    "target": "Price",
+    "task_type": "Regression",
+    "rows_raw": 128,
+    "cols_raw": 8,
+    "rows_used": 128,
+    "n_train": 102,
+    "n_test": 26,
+    "duplicate_rows": 0,
+    "missing_before": 0,
+    "missing_after": 0,
+    "excluded_columns": [
+      "Home"
+    ],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "LinearRegression",
+    "best_metrics": {
+      "mae": 8901.290743964873,
+      "mse": 114170418.45453876,
+      "rmse": 10685.055847048192,
+      "r2": 0.8062934622232129
+    },
+    "top_features": [
+      {
+        "feature": "Neighborhood",
+        "importance": 0.388743,
+        "raw_importance": 28470.48089,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "Brick",
+        "importance": 0.229142,
+        "raw_importance": 16781.709101,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "SqFt",
+        "importance": 0.166079,
+        "raw_importance": 12163.184747,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "Offers",
+        "importance": 0.130143,
+        "raw_importance": 9531.331691,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "Bathrooms",
+        "importance": 0.049346,
+        "raw_importance": 3613.944676,
+        "method": "linear_coefficients"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "04a_mixed_titanic",
+    "dataset": "datasets/titanic.csv",
+    "target": "Survived",
+    "task_type": "Classification",
+    "rows_raw": 891,
+    "cols_raw": 12,
+    "rows_used": 891,
+    "n_train": 712,
+    "n_test": 179,
+    "duplicate_rows": 0,
+    "missing_before": 866,
+    "missing_after": 0,
+    "excluded_columns": [
+      "PassengerId",
+      "Name"
+    ],
+    "datetime_columns": [],
+    "high_card_columns": [
+      "Ticket",
+      "Cabin"
+    ],
+    "cv_folds": 5,
+    "best_model": "SVC",
+    "best_metrics": {
+      "accuracy": 0.8212290502793296,
+      "precision_weighted": 0.8200120766010423,
+      "recall_weighted": 0.8212290502793296,
+      "f1_weighted": 0.8188647381237796,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "Sex",
+        "importance": 0.760531,
+        "raw_importance": 0.235601,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "SibSp",
+        "importance": 0.075617,
+        "raw_importance": 0.023425,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "Age",
+        "importance": 0.052165,
+        "raw_importance": 0.01616,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "Pclass",
+        "importance": 0.03722,
+        "raw_importance": 0.01153,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "Parch",
+        "importance": 0.033378,
+        "raw_importance": 0.01034,
+        "method": "permutation_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "04b_mixed_adult_sample",
+    "dataset": "data/samples/mixed_adult_sample.csv",
+    "target": "income",
+    "task_type": "Classification",
+    "rows_raw": 240,
+    "cols_raw": 7,
+    "rows_used": 240,
+    "n_train": 192,
+    "n_test": 48,
+    "duplicate_rows": 1,
+    "missing_before": 30,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "SVC",
+    "best_metrics": {
+      "accuracy": 0.875,
+      "precision_weighted": 0.875,
+      "recall_weighted": 0.875,
+      "f1_weighted": 0.875,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "capital_gain",
+        "importance": 0.355915,
+        "raw_importance": 0.158312,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "education",
+        "importance": 0.234195,
+        "raw_importance": 0.104171,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "hours_per_week",
+        "importance": 0.173903,
+        "raw_importance": 0.077352,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "sex",
+        "importance": 0.097698,
+        "raw_importance": 0.043456,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "age",
+        "importance": 0.095859,
+        "raw_importance": 0.042638,
+        "method": "permutation_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "05_injected_missing",
+    "dataset": "breast_cancer_injected_missing",
+    "target": "target",
+    "task_type": "Classification",
+    "rows_raw": 569,
+    "cols_raw": 32,
+    "rows_used": 559,
+    "n_train": 447,
+    "n_test": 112,
+    "duplicate_rows": 0,
+    "missing_before": 179,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "SVC",
+    "best_metrics": {
+      "accuracy": 0.9821428571428571,
+      "precision_weighted": 0.9821428571428571,
+      "recall_weighted": 0.9821428571428571,
+      "f1_weighted": 0.9821428571428571,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "worst texture",
+        "importance": 0.335995,
+        "raw_importance": 0.012459,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "worst fractal dimension",
+        "importance": 0.144969,
+        "raw_importance": 0.005375,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "region",
+        "importance": 0.097148,
+        "raw_importance": 0.003602,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "worst concavity",
+        "importance": 0.095334,
+        "raw_importance": 0.003535,
+        "method": "permutation_importance"
+      },
+      {
+        "feature": "mean concavity",
+        "importance": 0.09455,
+        "raw_importance": 0.003506,
+        "method": "permutation_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "06_duplicate_rows",
+    "dataset": "mixed_adult_with_30_duplicates",
+    "target": "income",
+    "task_type": "Classification",
+    "rows_raw": 270,
+    "cols_raw": 7,
+    "rows_used": 270,
+    "n_train": 216,
+    "n_test": 54,
+    "duplicate_rows": 31,
+    "missing_before": 32,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "RandomForestClassifier",
+    "best_metrics": {
+      "accuracy": 0.8888888888888888,
+      "precision_weighted": 0.8888888888888888,
+      "recall_weighted": 0.8888888888888888,
+      "f1_weighted": 0.8888888888888888,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "hours_per_week",
+        "importance": 0.256617,
+        "raw_importance": 0.256617,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "age",
+        "importance": 0.256502,
+        "raw_importance": 0.256502,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "capital_gain",
+        "importance": 0.212353,
+        "raw_importance": 0.212353,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "education",
+        "importance": 0.13121,
+        "raw_importance": 0.13121,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "workclass",
+        "importance": 0.094597,
+        "raw_importance": 0.094597,
+        "method": "tree_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "07_invalid_targets",
+    "dataset": "data/samples/invalid_targets_sample.csv",
+    "target": "order_item_id / constant_flag / all_null_col",
+    "task_type": "Rejected",
+    "rows_raw": 60,
+    "cols_raw": 7,
+    "rows_used": 0,
+    "best_model": "N/A (correctly blocked)",
+    "best_metrics": {
+      "order_item_id": {
+        "is_valid": false,
+        "error": "Target column 'order_item_id' appears to be an identifier (column name 'order_item_id' matches an identifier pattern) and is blocked as a prediction target."
+      },
+      "constant_flag": {
+        "is_valid": false,
+        "error": "Target column 'constant_flag' is constant (only 1 unique value) and cannot be modeled."
+      },
+      "all_null_col": {
+        "is_valid": false,
+        "error": "Target column 'all_null_col' is all-null (0 non-missing values)."
+      }
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "08_tiny_dataset",
+    "dataset": "synthetic_24rows_and_10row_reject",
+    "target": "label",
+    "task_type": "Classification",
+    "rows_raw": 24,
+    "cols_raw": 4,
+    "rows_used": 23,
+    "n_train": 18,
+    "n_test": 5,
+    "duplicate_rows": 0,
+    "missing_before": 0,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "DecisionTreeClassifier",
+    "best_metrics": {
+      "accuracy": 0.8,
+      "precision_weighted": 0.85,
+      "recall_weighted": 0.8,
+      "f1_weighted": 0.7809523809523808,
+      "n_classes": 2,
+      "sub20_rejected": true,
+      "sub20_error": "Dataset must have at least 20 rows for reliable splitting and model evaluation (found 10)."
+    },
+    "top_features": [
+      {
+        "feature": "num1",
+        "importance": 0.506013,
+        "raw_importance": 0.506013,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "num2",
+        "importance": 0.451659,
+        "raw_importance": 0.451659,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "cat1",
+        "importance": 0.042328,
+        "raw_importance": 0.042328,
+        "method": "tree_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "09_unseen_category_prediction",
+    "dataset": "mixed_adult_sample_unseen_row",
+    "target": "income",
+    "task_type": "Classification",
+    "rows_raw": 1,
+    "cols_raw": 6,
+    "rows_used": 1,
+    "best_model": "SVC",
+    "best_metrics": {
+      "prediction": ">50K",
+      "confidence": 0.9441
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "10_datetime_column",
+    "dataset": "data/samples/invalid_targets_sample.csv",
+    "target": "is_returned",
+    "task_type": "Classification",
+    "rows_raw": 60,
+    "cols_raw": 7,
+    "rows_used": 60,
+    "n_train": 48,
+    "n_test": 12,
+    "duplicate_rows": 0,
+    "missing_before": 0,
+    "missing_after": 0,
+    "excluded_columns": [
+      "order_item_id",
+      "constant_flag",
+      "all_null_col"
+    ],
+    "datetime_columns": [
+      "created_at"
+    ],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "LogisticRegression",
+    "best_metrics": {
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "category",
+        "importance": 0.596854,
+        "raw_importance": 3.80776,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "amount",
+        "importance": 0.253434,
+        "raw_importance": 1.616835,
+        "method": "linear_coefficients"
+      },
+      {
+        "feature": "created_at",
+        "importance": 0.149713,
+        "raw_importance": 0.955125,
+        "method": "linear_coefficients"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "11_pandas3_string_dtype",
+    "dataset": "synthetic_pandas3_string_pdNA",
+    "target": "outcome",
+    "task_type": "Classification",
+    "rows_raw": 80,
+    "cols_raw": 3,
+    "rows_used": 80,
+    "n_train": 64,
+    "n_test": 16,
+    "duplicate_rows": 16,
+    "missing_before": 2,
+    "missing_after": 0,
+    "excluded_columns": [],
+    "datetime_columns": [],
+    "high_card_columns": [],
+    "cv_folds": 5,
+    "best_model": "GradientBoostingClassifier",
+    "best_metrics": {
+      "accuracy": 0.6875,
+      "precision_weighted": 0.6904761904761905,
+      "recall_weighted": 0.6875,
+      "f1_weighted": 0.6862745098039216,
+      "n_classes": 2
+    },
+    "top_features": [
+      {
+        "feature": "score",
+        "importance": 0.808217,
+        "raw_importance": 0.808217,
+        "method": "tree_importance"
+      },
+      {
+        "feature": "color",
+        "importance": 0.191783,
+        "raw_importance": 0.191783,
+        "method": "tree_importance"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "case_id": "12_leakage_check",
+    "dataset": "synthetic_train_test_distribution_shift",
+    "target": "target",
+    "task_type": "Classification",
+    "rows_raw": 100,
+    "cols_raw": 3,
+    "rows_used": 100,
+    "best_model": "SVC",
+    "best_metrics": {
+      "fitted_imputer_median": 10.0,
+      "expected_train_median": 10.0,
+      "fitted_scaler_mean": 208.0,
+      "expected_train_mean": 208.0,
+      "full_dataset_mean": 198.1,
+      "no_leakage_verified": true
+    },
+    "status": "PASS"
+  }
+]
